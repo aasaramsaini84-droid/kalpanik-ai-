@@ -97,7 +97,8 @@ function makeImg() {
 
   const text = encodeURIComponent(p + ', ' + st);
   const seed = Math.floor(Math.random() * 999999);
-  imgUrl = 'https://pollinations.ai' + text + '?width=' + sz[0] + '&height=' + sz[1] + '&seed=' + seed + '&nologo=true';
+   imgUrl ='https://image.pollinations.ai/prompt/' + text + '?width=' + sz[0] + '&height=' + sz[1] + '&seed=' + seed + '&nologo=true';
+   + sz[0] + '&height=' + sz[1] + '&seed=' + seed + '&nologo=true';
 
   const pic = document.getElementById('pic');
   pic.onload = function() {
