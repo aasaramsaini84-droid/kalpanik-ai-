@@ -130,11 +130,11 @@ async function dlImg() {
 }
 
 function shareSite() {
-  window.open('https://whatsapp.com' + encodeURIComponent('मेरी नई AI वेबसाइट से फ्री में फोटो बनाएं: ' + site), '_blank');
+  window.open('https://api.whatsapp.com/send?text=' + encodeURIComponent('मेरी नई AI वेबसाइट से फ्री में फोटो बनाएं: ' + site), '_blank');
 }
 
 function shareImg() {
-  window.open('https://whatsapp.com' + encodeURIComponent('देखो मैंने AAS AI STUDIO से यह फोटो बनाई है: ' + imgUrl + '\nआप भी बनाएं: ' + site), '_blank');
+  window.open('https://api.whatsapp.com/send?text=' + encodeURIComponent('देखो मैंने AAS AI STUDIO से यह फोटो बनाई है: ' + imgUrl + '\nआप भी बनाएं: ' + site), '_blank');
 }
 </script>
 </body>
